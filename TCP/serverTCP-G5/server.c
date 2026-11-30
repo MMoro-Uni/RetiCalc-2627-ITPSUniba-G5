@@ -1,4 +1,4 @@
-#define WIN32_LEAN_AND_MEAN //usato da winsock2 per non fare casini con windows.h
+#define WIN32_LEAN_AND_MEAN //usato da winsock2 per non creare conflitti con windows.h
 
 #include <windows.h>
 #include <winsock2.h>
